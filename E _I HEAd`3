@@ -1,0 +1,40 @@
+[33m217aaf1[m[33m ([m[1;36mHEAD -> [m[1;32mrebasetest[m[33m)[m Added other
+[33m7447288[m added A line
+[33mf0353dc[m created fILe
+[33mb3ee2c5[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/gradle-remove-redundancies[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Add test for duplicate pet name during update
+[33mb11afec[m Add test for updating pet with same name
+[33m1312314[m Remove unused Vets object from VetController
+[33m9a5d50c[m Upgrade to Spring Boot 4.1
+[33ma2c2ef9[m Register native resource hints for nested db/{h2,mysql,postgres}/ scripts
+[33m753d35c[m Validate future visit dates
+[33m3c06fbf[m fix: add @Size validation on Person firstName and lastName
+[33m45649e0[m Improve documentation for running container image
+[33ma6efbed[m Add missing validation test for Person.lastName
+[33mc7ee170[m Be more careful with allowed fields in binders
+[33mf1e0e22[m Add comment in properties to remind about actuators
+[33medf4db2[m Update MySQL and PostgreSQL Docker images to latest versions
+[33m7ba7f84[m Fixing cyclonedx for gradle
+[33mc71ccfd[m Revert checkstyle to latest v12
+[33m37c7f98[m Update dependencies and improve test method naming conventions
+[33me316074[m Set fetch size for Hibernate
+[33ma4fcf04[m Fix main method for docker compose
+[33mab1d536[m Merge pull request #2188 from anirudhasht
+[33mf5b8a89[m Polish "Fix Java version mismatch and clarify Gradle usage in readme"
+[33m430b5ff[m Fix Java version mismatch and clarify Gradle usage in readme
+[33m987613e[m Polish
+[33m5149abb[m Upgrade to native buildtools 0.11.3
+[33m8f5f58c[m Upgrade to Apache Maven 3.9.12
+[33m95f7e82[m Upgrade to Spring Boot 4.0.1
+[33m2beb238[m Remove outdated references to HSQLDB
+[33mfd4361b[m Use snake case physical naming strategy
+[33m3e1ce23[m Polish
+[33m134c5a3[m Use more specific test dependencies
+[33m44d5f21[m Remove jspecify annotations
+[33ma9b7c6b[m Use canonical starter name for Boot 4.0
+[33m828940e[m Support building with Java 17
+[33mfc1c749[m Revert removal of --release 17
+[33m8f08b38[m fix: update MySQL user creation for MySQL 8.0+ compatibility
+[33m37d5315[m Upgrade to Spring Boot 4.0.0
+[33mb5a630b[m Remove outdated wrapper
+[33m9725f6d[m Upgrade to Gradle 9.2.0
+[33m645c852[m Upgrad to Spring Boot 4.0.0-RC2
